@@ -15,8 +15,3 @@ Final Project, Event Driven Programming. Plain HTML, CSS and JavaScript (Leaflet
 | portfolio.js | click, input | category filter, live search, card highlight |
 | contact.js | blur, input, submit, click | form validation, Copy email |
 | map.js | click | place list, markers, Show all markers |
-
-## GitHub and Vercel
-1. Create a public GitHub repo and upload everything in this folder (keep the folder structure).
-2. On vercel.com choose Add New > Project, import the repo, set Framework Preset to "Other" and click Deploy.
-3. Map pin positions are approximate. Replace the numbers in js/map.js with coordinates copied from Google Maps.
