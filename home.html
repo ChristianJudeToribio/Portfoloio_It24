@@ -1,7 +1,6 @@
 <!DOCTYPE html>
-<!-- index.html : landing page / entry hub.
-     Introduces the site, links to the other pages and lists the
-     event-driven features so they are easy to find when presenting. -->
+<!-- home.html : Home / About page.
+     Profile photo goes in assets/profile.jpg (falls back to the CJ initials if missing). -->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -39,12 +38,35 @@
   <main>
     <section class="hero">
       <div class="container about">
-        <div class="avatar" aria-hidden="true">CJ</div>
+        <!-- Profile picture: save your photo as assets/profile.jpg.
+             Until it exists, the CJ initials circle is shown instead. -->
+        <div class="avatar-wrap">
+          <img class="avatar-photo" src="assets/profile.jpg" alt="Photo of Christian Jude I. Toribio" width="160" height="160" onerror="this.parentNode.classList.add('no-photo');this.remove()">
+          <div class="avatar" aria-hidden="true">CJ</div>
+        </div>
         <div>
           <span class="eyebrow">About me</span>
           <h1>Christian Jude <span>I. Toribio</span></h1>
           <p class="lead">2nd Year BSIT Student at Northern Bukidnon State College | Aspiring Software &amp; Network Developer from Manolo Fortich, Bukidnon.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2>Profile</h2>
+      <div class="profile-layout">
+        <div class="profile-bio">
+          <p>I'm Christian Jude I. Toribio, a 2nd year BS Information Technology student at Northern Bukidnon State College, from Manolo Fortich, Bukidnon.</p>
+          <p>I'm aiming to become a software and network developer. I enjoy building small web projects with HTML, CSS and JavaScript, practicing Java, and getting hands-on with IP addressing and basic networks. When I'm not coding, I like gaming and playing table tennis.</p>
+        </div>
+        <dl class="profile-facts">
+          <div><dt>Name</dt><dd>Christian Jude I. Toribio</dd></div>
+          <div><dt>Course</dt><dd>BS Information Technology, 2nd Year</dd></div>
+          <div><dt>School</dt><dd>Northern Bukidnon State College</dd></div>
+          <div><dt>Location</dt><dd>Manolo Fortich, Bukidnon, Philippines</dd></div>
+          <div><dt>Goal</dt><dd>Software &amp; Network Developer</dd></div>
+          <div><dt>Interests</dt><dd>Coding, gaming, table tennis</dd></div>
+        </dl>
       </div>
     </section>
 
